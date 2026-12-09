@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>
+        med account
+    </title>
+</head>
+
+<body>
+    <p style="color: green; font-size: 20px;"> meb account </p>
+    <p style="text-align: center; font-size:20px;"> สมัครสมาชิก MEB Account </p>
+    <p style="color:green; text-align: center;">กรุณาใส่ข้อมูลที่มีเครื่องหมาย * ให้ครบถ้วน</p>
+
+    <form action="https://httpbin.org/post" method="post" enctype="multipart/form-data">
+
+        <div style="max-width: 550px;margin: 0 auto;">
+
+            <label for="User"> Username <span style="color: red;">*</span> <span style="font-size:12px ; color: gray;">
+                    ต้องมีไม่ต่ำกว่า 4 ตัว อักษร
+                    และยาวไม่เกิน 32
+                    ตัวอักษร
+                    และใช้ตัวอักษรภาษาอังกฤษ a ถึง Z หรือเครื่องหมาย _-@</span></label><br>
+            <input type="text" id="User" name="User" required style="width: 100%; padding: 8px;">
+
+
+            <label for="password"> Password <span style="color: red;">*</span> <span
+                    style="font-size:12px ; color: gray;">ระบุอย่างน้อย
+                    8
+                    ตัว</span></label><br>
+            <input type="password" id="password" name="password" required style="width: 100%; padding: 8px;">
+
+
+            <label for="retype_password"> Retype Password <span style="color: red;">*</span> </label><br>
+            <input type="password" id="retype_password" name="retype_password" required
+                style="width: 100%; padding: 8px;">
+
+
+            <label for="E_mail"> E-mail <span style="color: red;">*</span> </label><br>
+            <input type="text" id="E_mail" name="E_mail" required style="width: 100%; padding: 8px;">
+
+
+            <label for="Display_name"> Displayname <span style="color: red;">*</span> </label><br>
+            <input type="text" id="Display_name" name="Display_name" required style="width: 100%; padding: 8px;">
+
+            <label for="gender"> Gender </label><br>
+            <select>
+                <option value="male"> Male </option>
+                <option value="female"> Female </option>
+                <option value="No_specified"> No specified </option>
+            </select>
+
+        </div>
+
+        <div style="text-align: center;">
+            <button type="submit "> ส่งข้อมูล
+            </button>
+        </div>
+    </form>
+</body>
+
+</html>
